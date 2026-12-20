@@ -33,5 +33,5 @@ int main()
 ```
 
 ## Kaynak
-https://www.geeksforgeeks.org/cpp/exception-handling-c/
+[geeksforgeeks](https://www.geeksforgeeks.org/cpp/exception-handling-c/)
 
