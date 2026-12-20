@@ -4,3 +4,5 @@ Bu günlük benim bilgisayar mühendisliği ile ilgili yeni öğrendiğim bilgil
 
 ## Notlar
 | Tarih | Konu | Not Dosyası |
+
+| 20.12.2026 | cpp try-catch yapısı | [geeksforgeeks](https://www.geeksforgeeks.org/cpp/exception-handling-c/)
